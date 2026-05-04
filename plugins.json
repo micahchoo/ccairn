@@ -1,0 +1,36 @@
+{
+  "family": "ccairn",
+  "tagline": "Markers for the next traveler — Claude Code session lifecycle plugins.",
+  "shared_conventions": {
+    "quiet_flag": ".claude/.ccairn-quiet",
+    "path_pattern": "${CLAUDE_PLUGIN_ROOT}",
+    "metaphor": "cairn"
+  },
+  "plugins": [
+    {
+      "name": "ccairn-handoff",
+      "axis": "boundary",
+      "fires_on": "artifact",
+      "repo": "https://github.com/micahchoo/ccairn-handoff",
+      "version": "1.0.0",
+      "summary": "Write/read structured HANDOFF.md at session edges; walk the seeds triage queue."
+    },
+    {
+      "name": "ccairn-librarian",
+      "axis": "steward",
+      "fires_on": "condition",
+      "repo": "https://github.com/micahchoo/ccairn-librarian",
+      "version": "1.0.0",
+      "summary": ".claude/ directory steward: catalog, audit, split CLAUDE.md, persist reference docs."
+    }
+  ],
+  "roadmap": [
+    {
+      "name": "ccairn-cartographer",
+      "axis": "learner",
+      "fires_on": "pattern",
+      "summary": "Cross-session pattern recognition and meta-knowledge ratcheting (record-extractor → mulch → suggested skills → cross-project learning).",
+      "status": "design phase — pieces exist as scattered scripts/agents in standalone configs"
+    }
+  ]
+}
